@@ -29,5 +29,5 @@ https://github.com/thimsitha2005-hash/coffee-shop-app
 
 ## Getting Started
 
-flutter pub get
-flutter run
+- flutter pub get
+- flutter run
