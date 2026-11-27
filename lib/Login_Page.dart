@@ -1,5 +1,6 @@
-import 'package:coffeeapp/MainPage.dart';
 import 'package:flutter/material.dart';
+import 'package:coffeeapp/MainPage.dart';
+
 
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});
@@ -9,13 +10,10 @@ class LoginPage extends StatefulWidget {
 }
 
 class _LoginPageState extends State<LoginPage> {
-  final TextEditingController usernameController =
-  TextEditingController();
+  final TextEditingController usernameController = TextEditingController();
+  final TextEditingController passwordController = TextEditingController();
 
-  final TextEditingController passwordController =
-  TextEditingController();
-
-  bool isObsecure = true;
+  bool isObscure = true;
 
   // ================= LOGIN INFORMATION =================
   // You can change these values
@@ -26,6 +24,7 @@ class _LoginPageState extends State<LoginPage> {
   void dispose() {
     usernameController.dispose();
     passwordController.dispose();
+
     super.dispose();
   }
 
@@ -259,7 +258,7 @@ class _LoginPageState extends State<LoginPage> {
                 TextField(
                   controller: passwordController,
 
-                  obscureText: isObsecure,
+                  obscureText: isObscure,
 
                   decoration: InputDecoration(
                     label: const Text(
@@ -280,12 +279,12 @@ class _LoginPageState extends State<LoginPage> {
                     suffixIcon: IconButton(
                       onPressed: () {
                         setState(() {
-                          isObsecure = !isObsecure;
+                          isObscure = !isObscure;
                         });
                       },
 
                       icon: Icon(
-                        isObsecure
+                        isObscure
                             ? Icons.visibility_off_outlined
                             : Icons.visibility_outlined,
 
