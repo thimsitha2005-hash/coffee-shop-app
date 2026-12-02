@@ -1,4 +1,4 @@
-# Coffee Shop App
+# ☕ Coffee Shop App
 
 A Flutter mobile application focused on
 coffee shop UI development.
@@ -29,36 +29,22 @@ https://github.com/thimsitha2005-hash/coffee-shop-app
 
 ## Getting Started
 
-<<<<<<< Updated upstream
-- flutter pub get
-- flutter run
-
-=======
+```bash
 flutter pub get
 flutter run
+```
 
 ## Screenshots
 
-### Login Screen
-![Login](lib/screenshots/Login.png)
+<p align="center">
+  <img src="assets/screenshots/login.png" width="200" />
+  <img src="assets/screenshots/home.png" width="200" />
+  <img src="assets/screenshots/categories.png" width="200" />
+  <img src="assets/screenshots/product_detail.png" width="200" />
+</p>
 
-### Home Screen
-![Home](lib/screenshots/Home.png)
-
-### Product Detail Screen
-![Product Detail](lib/screenshots/Product_Detail.png)
-
-### Category Screen
-![Category](lib/screenshots/Categories.png)
-
-### Shopping Cart
-![Cart](lib/screenshots/Cart.png)
-
-### Favorite Screen
-![Favorite](lib/screenshots/Favorite.png)
-
-### Profile Screen
-![Profile](lib/screenshots/Profile.png)
-
-
->>>>>>> Stashed changes
+<p align="center">
+  <img src="assets/screenshots/cart.png" width="200" />
+  <img src="assets/screenshots/favorite.png" width="200" />
+  <img src="assets/screenshots/profile.png" width="200" />
+</p>
